@@ -23,7 +23,14 @@ Proyecto backend para tienda en línea, generado con Maven y Spring Boot.
 2. Configurar la base de datos en `application.properties`
 3. Ejecutar: `mvn spring-boot:run`
 
+- Estructura base y dependencias agregadas
+- Configuración inicial de la base de datos MySQL
+- Entidad `User` creada: modelo básico de usuario
 ## Avances del proyecto
+- Estructura base y dependencias agregadas
+- Configuración inicial de la base de datos MySQL
+- Entidad `User` creada: modelo básico de usuario
+- Entidad `Product` creada: modelo básico de producto
 - Estructura base y dependencias agregadas
 - Configuración inicial de la base de datos MySQL
 - Entidad `User` creada: modelo básico de usuario
