@@ -26,14 +26,13 @@ Proyecto backend para tienda en línea, generado con Maven y Spring Boot.
 - Estructura base y dependencias agregadas
 - Configuración inicial de la base de datos MySQL
 - Entidad `User` creada: modelo básico de usuario
+
 ## Avances del proyecto
 - Estructura base y dependencias agregadas
 - Configuración inicial de la base de datos MySQL
 - Entidad `User` creada: modelo básico de usuario
 - Entidad `Product` creada: modelo básico de producto
-- Estructura base y dependencias agregadas
-- Configuración inicial de la base de datos MySQL
-- Entidad `User` creada: modelo básico de usuario
+- Entidad `Cart` creada: modelo básico de carrito de compras
 
 ## Licencia
 MIT License
