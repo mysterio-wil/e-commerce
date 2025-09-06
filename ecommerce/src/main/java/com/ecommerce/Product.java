@@ -1,6 +1,7 @@
 package com.ecommerce;
 
 import jakarta.persistence.*;
+import java.math.BigDecimal;
 
 // Entidad Product para la base de datos
 @Entity
@@ -12,7 +13,7 @@ public class Product {
 
     private String name;
     private String description;
-    private Double price;
+    private BigDecimal price;
     private Integer stock;
 
     // Constructor vacío
@@ -28,8 +29,8 @@ public class Product {
     public String getDescription() { return description; }
     public void setDescription(String description) { this.description = description; }
 
-    public Double getPrice() { return price; }
-    public void setPrice(Double price) { this.price = price; }
+    public BigDecimal getPrice() { return price; }
+    public void setPrice(BigDecimal price) { this.price = price; }
 
     public Integer getStock() { return stock; }
     public void setStock(Integer stock) { this.stock = stock; }

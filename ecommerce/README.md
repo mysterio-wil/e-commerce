@@ -1,38 +1,36 @@
-
-
 # Backend E-commerce
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![H2](https://img.shields.io/badge/H2-596D78?style=for-the-badge&logo=h2&logoColor=white)
 
-Proyecto backend para tienda en línea, generado con Maven y Spring Boot.
+Proyecto backend para una tienda en línea, desarrollado con Spring Boot y Maven.
 
-[MIT License](../LICENSE)
+## Requisitos
+- Java JDK 17 o superior.
+- Apache Maven.
 
-## Estructura del proyecto
-- **Dependencias:** Spring Boot, Web, Data JPA, MySQL, Security, DevTools
-- **Carpeta principal:** `ecommerce`
-- **Código fuente:** `src/main/java/com/ecommerce/`
-- **Recursos:** `src/main/resources/`
-- **Pruebas:** `src/test/java/com/ecommerce/`
+## Instalación y Ejecución
 
-## Instalación y ejecución
-1. Clonar el repositorio
-2. Configurar la base de datos en `application.properties`
-3. Ejecutar: `mvn spring-boot:run`
+1.  **Construir el proyecto:**
+    Navega a la carpeta `ecommerce` y ejecuta el siguiente comando para compilar el proyecto y descargar las dependencias:
+    ```bash
+    mvn clean install
+    ```
 
-- Estructura base y dependencias agregadas
-- Configuración inicial de la base de datos MySQL
-- Entidad `User` creada: modelo básico de usuario
+2.  **Ejecutar la aplicación:**
+    Una vez compilado, puedes iniciar la aplicación con el siguiente comando:
+    ```bash
+    mvn spring-boot:run
+    ```
+    La aplicación estará disponible en `http://localhost:8080`.
 
-## Avances del proyecto
-- Estructura base y dependencias agregadas
-- Configuración inicial de la base de datos MySQL
-- Entidad `User` creada: modelo básico de usuario
-- Entidad `Product` creada: modelo básico de producto
-- Entidad `Cart` creada: modelo básico de carrito de compras
+## Base de Datos
 
-## Licencia
-MIT License
+Este proyecto utiliza una base de datos en memoria H2 para facilitar el desarrollo y las pruebas.
+
+- **URL de la Consola H2:** [http://localhost:8080/h2-console](http://localhost:8080/h2-console)
+- **JDBC URL:** `jdbc:h2:mem:testdb`
+- **Usuario:** `sa`
+- **Contraseña:** (dejar en blanco)
